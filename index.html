@@ -1,312 +1,474 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fairway Coffee | Specialty Coffee &amp; Food Delivery in Pakistan</title>
-<meta name="description" content="Exceptional coffee, delicious food and unforgettable flavours, delivered. Order Fairway Coffee directly on WhatsApp. Open 24 hours.">
-<meta name="theme-color" content="#101412">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Fairway Coffee","telephone":"+923058593000","openingHours":"Mo-Su 00:00-24:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","bestRating":"5","reviewCount":"66"}}</script>
-<style>
-:root{--ch:#101412;--fg:#123C2C;--cr:#F5F0E6;--gd:#C5A46D;--wh:#fff;--mut:#A9B3AC;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--e:cubic-bezier(.2,.7,.2,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--ch);color:var(--mut);font:400 16px/1.7 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased;animation:fade .9s var(--e)}
-@keyframes fade{from{opacity:0}}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--gd);outline-offset:3px}
-.w{max-width:1220px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--serif);color:var(--cr);font-weight:400;line-height:1.08}
-h2{font-size:clamp(34px,5vw,62px)}
-.eyebrow{display:block;font-size:12px;letter-spacing:.3em;font-weight:700;color:var(--gd);margin-bottom:18px}
-.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:15px 28px;font-weight:700;font-size:13px;letter-spacing:.14em;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--e),background .3s,color .3s,border-color .3s}
-.btn:hover{transform:translateY(-3px)}
-.gold{background:var(--gd);color:var(--ch)}.gold:hover{background:#E0C48F}
-.ghost{border-color:rgba(245,240,230,.4);color:var(--cr)}.ghost:hover{border-color:var(--gd);color:var(--gd)}
-.wa{background:#25D366;color:#05230F}.wa:hover{background:#3BE57D}
-.btn svg.i{width:18px;height:18px;fill:currentColor}
-/* art + photo slots */
-.ph{position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,rgba(197,164,109,.22),transparent 55%),linear-gradient(150deg,var(--fg),var(--ch))}
-.ph>svg{position:absolute;left:50%;top:50%;width:46%;max-width:200px;transform:translate(-50%,-50%);stroke:var(--gd);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
-.ph .im{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity .8s,transform 1.2s var(--e)}
-.ph.has .im{opacity:1}.ph.has>svg{opacity:0}
-.steam{stroke-dasharray:6 8;animation:st 3s linear infinite}
-@keyframes st{to{stroke-dashoffset:-56}}
-/* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
-nav.s{background:rgba(16,20,18,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:rgba(197,164,109,.2)}
-.nb{display:flex;align-items:center;justify-content:space-between;height:76px}
-.lg{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:22px;letter-spacing:.24em;color:var(--cr)}
-.lg svg{width:28px;height:28px;fill:none;stroke:var(--gd);stroke-width:1.8}
-.nl{display:flex;gap:32px;font-size:13px;letter-spacing:.12em;font-weight:500;color:var(--cr)}
-.nl a{position:relative;padding:4px 0}
-.nl a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gd);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--e)}
-.nl a:hover::after,.nl a.on::after{transform:scaleX(1)}
-.nr{display:flex;gap:14px;align-items:center}
-.nr .btn{padding:11px 20px;font-size:12px}
-.bg{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
-.bg i{display:block;width:24px;height:1.5px;background:var(--cr);margin:6px auto;transition:.3s}
-/* hero */
-.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;isolation:isolate}
-.hero .ph{position:absolute;inset:-4%;z-index:-2;animation:zoom 22s ease-out forwards;will-change:transform}
-.hero .ph>svg{left:78%;width:34%;max-width:420px;stroke-width:1.1;opacity:.5}
-@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(95deg,rgba(16,20,18,.92) 10%,rgba(16,20,18,.45) 70%),linear-gradient(0deg,var(--ch),transparent 30%)}
-.hero h1{font-size:clamp(46px,9vw,124px);letter-spacing:-.01em;max-width:11ch}
-.hero h1 em{color:var(--gd);font-style:italic}
-.hero h1 span,.hero p,.hero .cta{display:block;opacity:0;transform:translateY(34px);animation:up 1.1s var(--e) forwards}
-.hero h1 span:nth-child(2){animation-delay:.18s}.hero p{animation-delay:.4s}.hero .cta{animation-delay:.6s}
-@keyframes up{to{opacity:1;transform:none}}
-.hero p{max-width:520px;margin:28px 0 38px;font-size:clamp(16px,1.6vw,19px);color:#D6DBD6}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.scroll{position:absolute;bottom:26px;left:50%;width:1px;height:54px;background:linear-gradient(var(--gd),transparent);animation:sc 2s infinite}
-@keyframes sc{50%{transform:scaleY(.5);transform-origin:top}}
-/* sections */
-section{padding:clamp(80px,11vw,140px) 0}
-.rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--e),transform .9s var(--e)}
-.rv.in{opacity:1;transform:none}
-.about{background:var(--cr);color:#3B463F}
-.about h2{color:var(--ch)}.about .eyebrow{color:#8A6D3B}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
-.about .ph{aspect-ratio:4/5;border-radius:200px 200px 16px 16px;box-shadow:0 40px 80px rgba(16,20,18,.3)}
-.about p{font-size:18px;margin-top:24px;max-width:520px}
-/* menu */
-.mh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
-.spend{border:1px solid var(--gd);border-radius:14px;padding:18px 26px;background:rgba(197,164,109,.08);text-align:center}
-.spend small{display:block;font-size:11px;letter-spacing:.3em;font-weight:700;color:var(--gd)}
-.spend b{font-family:var(--serif);font-size:26px;color:var(--cr);font-weight:400}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-.tab{background:none;border:1px solid rgba(245,240,230,.22);color:var(--cr);border-radius:999px;padding:10px 20px;font:500 13px var(--sans);letter-spacing:.08em;cursor:pointer;transition:.3s}
-.tab:hover{border-color:var(--gd)}.tab[aria-pressed=true]{background:var(--gd);border-color:var(--gd);color:var(--ch);font-weight:700}
-.note{font-size:13px;margin-bottom:34px}
-.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:26px}
-.mc{background:linear-gradient(170deg,#18211C,#121815);border:1px solid rgba(197,164,109,.18);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;animation:in .6s var(--e) backwards;transition:transform .45s var(--e),border-color .3s,box-shadow .45s}
-.mc:hover{transform:translateY(-8px);border-color:var(--gd);box-shadow:0 30px 60px rgba(0,0,0,.5)}
-@keyframes in{from{opacity:0;transform:translateY(24px)}}
-.mc .ph{height:210px}.mc:hover .im{transform:scale(1.08)}
-.mb{padding:22px;display:flex;flex-direction:column;flex:1}
-.mb h3{font-size:23px}.mb p{font-size:14.5px;margin:8px 0 18px}
-.mp{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.mp b{font-family:var(--serif);font-size:21px;color:var(--gd);font-weight:400}
-.mp .btn{padding:10px 18px;font-size:11.5px}
-/* why */
-.why{background:var(--fg)}
-.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:50px}
-.f{padding:34px 28px;border-radius:18px;background:rgba(16,20,18,.35);border:1px solid rgba(197,164,109,.25);backdrop-filter:blur(10px);transition:transform .4s var(--e),background .4s,border-color .4s}
-.f:hover{transform:translateY(-8px);background:rgba(16,20,18,.6);border-color:var(--gd)}
-.f svg{width:44px;height:44px;fill:none;stroke:var(--gd);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:22px;transition:transform .5s var(--e)}
-.f:hover svg{transform:rotate(-8deg) scale(1.12)}
-.f h3{font-size:24px;margin-bottom:8px}.f p{font-size:14.5px;color:#C4CCC6}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px;margin-top:46px}
-.gi{border-radius:16px;position:relative}
-.gi:nth-child(1){grid-column:span 5;grid-row:span 3}.gi:nth-child(2){grid-column:span 4;grid-row:span 2}.gi:nth-child(3){grid-column:span 3;grid-row:span 3}
-.gi:nth-child(4){grid-column:span 4;grid-row:span 1}.gi:nth-child(5){grid-column:span 4;grid-row:span 2}.gi:nth-child(6){grid-column:span 3;grid-row:span 2}
-.gi .im{transition:opacity .8s,transform 1s var(--e)}.gi:hover .im,.gi:hover>svg{transform:scale(1.08)}
-.gi:hover>svg{transform:translate(-50%,-50%) scale(1.1)}
-.gi figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--cr);background:linear-gradient(0deg,rgba(16,20,18,.85),transparent);opacity:0;transform:translateY(10px);transition:.4s var(--e)}
-.gi:hover figcaption,.gi:focus-within figcaption{opacity:1;transform:none}
-/* reviews */
-.rt{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
-.score{font-family:var(--serif);font-size:clamp(80px,12vw,150px);line-height:1;color:var(--cr)}
-.score small{font-size:.3em;color:var(--mut)}
-.stars{position:relative;display:inline-block;font-size:28px;letter-spacing:6px;color:rgba(245,240,230,.2);margin:8px 0}
-.stars::before{content:"★★★★★";position:absolute;left:0;top:0;width:82%;overflow:hidden;white-space:nowrap;color:var(--gd)}
-.rc{display:grid;gap:18px}
-.r{padding:26px 28px;border-radius:16px;border:1px solid rgba(197,164,109,.2);background:rgba(255,255,255,.03);transition:.4s var(--e)}
-.r:hover{transform:translateX(8px);border-color:var(--gd)}
-.r q{display:block;font-family:var(--serif);font-size:20px;color:var(--cr);quotes:none;line-height:1.4}
-.r span{display:block;margin-top:12px;font-size:12px;letter-spacing:.14em;color:var(--gd);font-weight:700}
-/* order */
-.order{background:linear-gradient(135deg,#0E5A3A,var(--fg) 60%);text-align:center;position:relative;overflow:hidden}
-.order::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-160px;top:-200px;border:1px solid rgba(197,164,109,.3);box-shadow:0 0 0 70px rgba(197,164,109,.05),0 0 0 140px rgba(197,164,109,.03)}
-.order .w{position:relative}
-.order h2{max-width:15ch;margin:0 auto}
-.order p{max-width:520px;margin:22px auto 36px;color:#D6E3DB;font-size:18px}
-.btn.big{padding:21px 44px;font-size:15px;box-shadow:0 20px 50px rgba(37,211,102,.35)}
-/* contact */
-.cg{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;margin-top:46px}
-.ci{display:grid;gap:14px;align-content:start}
-.ci div{padding:22px 24px;border-radius:14px;border:1px solid rgba(197,164,109,.2)}
-.ci small{display:block;font-size:11px;letter-spacing:.28em;color:var(--gd);font-weight:700}
-.ci b{font-family:var(--serif);font-size:23px;color:var(--cr);font-weight:400}
-.map{min-height:340px;border-radius:18px;border:1px solid rgba(197,164,109,.25);display:grid;place-items:center;text-align:center;padding:24px;font-size:14px}
-.map iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:18px;filter:grayscale(.4) contrast(1.05)}
-/* footer */
-footer{background:#0A0D0B;border-top:1px solid rgba(197,164,109,.2);padding:70px 0 30px;font-size:14px}
-.fc{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(245,240,230,.1)}
-footer h4{color:var(--cr);font-size:12px;letter-spacing:.25em;margin-bottom:16px}
-footer a{display:block;padding:3px 0;transition:color .3s}footer a:hover{color:var(--gd)}
-.cp{padding-top:24px;font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.5);animation:pl 2.8s infinite;transition:transform .3s}
-.fab:hover{transform:scale(1.1)}.fab svg{width:32px;height:32px;fill:#fff}
-@keyframes pl{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5),0 12px 30px rgba(0,0,0,.5)}70%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 12px 30px rgba(0,0,0,.5)}}
-@media(max-width:900px){
- .nl,.nr .btn{display:none}.bg{display:block}
- nav.open{background:var(--ch)}nav.open .nl{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--ch);padding:10px 24px 26px;border-bottom:1px solid rgba(197,164,109,.25)}
- nav.open .nl a{padding:16px 0;font-size:15px;border-bottom:1px solid rgba(245,240,230,.08)}
- nav.open .bg i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}nav.open .bg i:nth-child(2){opacity:0}nav.open .bg i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
- .split,.rt,.cg{grid-template-columns:1fr}.fc{grid-template-columns:1fr 1fr}
- .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}.gi:nth-child(n){grid-column:span 1;grid-row:span 1}.gi:nth-child(1),.gi:nth-child(4){grid-column:span 2;grid-row:span 2}
- .gi figcaption{opacity:1;transform:none}.hero .ph>svg{left:50%;top:30%;width:50%}.about .ph{max-width:420px}
-}
-@media(max-width:520px){.fc{grid-template-columns:1fr}.btn{padding:14px 22px}.cta .btn{flex:1;justify-content:center}}
-@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,.hero h1 span,.hero p,.hero .cta{opacity:1;transform:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10271f">
+  <meta name="description" content="Discover Fairway Coffee — exceptional coffee, delicious food and convenient WhatsApp ordering.">
+  <title>Fairway Coffee | Good Coffee. Great Moments.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#10271f;--green2:#18392d;--green3:#244b3a;
+      --cream:#f4efe5;--paper:#fbf8f1;--gold:#c9a66b;--ink:#17221c;
+      --muted:#777b72;--line:rgba(23,34,28,.13);--white:#fff;
+      --serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;
+      --shadow:0 22px 70px rgba(0,0,0,.16);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--sans);background:var(--paper);color:var(--ink);overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    img{display:block;width:100%;height:100%;object-fit:cover}
+    button{font:inherit}
+    .wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--gold)}
+    .eyebrow:before{content:"";width:28px;height:1px;background:currentColor}
+    .section-title{font:600 clamp(38px,5vw,66px)/1.08 var(--serif);letter-spacing:-1.8px}
+    .section-copy{color:var(--muted);line-height:1.85;font-size:14px;max-width:490px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 23px;min-height:52px;border:1px solid transparent;font-size:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;transition:.3s;cursor:pointer}
+    .btn-gold{background:var(--gold);color:#17231c}
+    .btn-gold:hover{background:#dfc18d;transform:translateY(-3px);box-shadow:0 12px 30px #c9a66b44}
+    .btn-outline{border-color:rgba(255,255,255,.5);color:white;background:transparent}
+    .btn-outline:hover{background:white;color:var(--green)}
+    .btn-dark{background:var(--green);color:white}
+    .btn-dark:hover{background:var(--green3);transform:translateY(-2px)}
+    .arrow{font-size:16px;line-height:0}
+    /* Navigation */
+    .nav{position:absolute;z-index:20;top:0;left:0;width:100%;color:white;border-bottom:1px solid rgba(255,255,255,.17)}
+    .nav-inner{height:88px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:600 19px var(--serif)}
+    .brand-name{font:600 21px var(--serif);letter-spacing:.3px}
+    .brand-name small{display:block;font:600 8px var(--sans);letter-spacing:3px;text-transform:uppercase;color:#d4bd91;margin-top:3px}
+    .nav-links{display:flex;align-items:center;gap:34px}
+    .nav-links a{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:#eee;transition:.25s}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:13px 18px;border:1px solid var(--gold);color:var(--gold)!important}
+    .menu-toggle{display:none;background:none;border:0;color:white;font-size:27px;cursor:pointer}
+    /* Hero */
+    .hero{min-height:760px;height:min(900px,100svh);position:relative;display:flex;align-items:center;color:white;background:#17251e;overflow:hidden}
+    .hero-bg{position:absolute;inset:0}
+    .hero-bg img{object-position:center 55%;animation:heroZoom 18s ease-in-out infinite alternate}
+    .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,15,.88) 0%,rgba(8,20,15,.68) 42%,rgba(8,20,15,.18) 100%),linear-gradient(0deg,rgba(8,20,15,.48),transparent 42%)}
+    @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+    .hero-content{position:relative;z-index:2;padding-top:65px;max-width:730px}
+    .hero .eyebrow{margin-bottom:26px}
+    .hero h1{font:600 clamp(58px,8vw,104px)/.99 var(--serif);letter-spacing:-3.5px;max-width:780px}
+    .hero h1 em{color:var(--gold);font-weight:500}
+    .hero-copy{font-size:15px;line-height:1.9;color:rgba(255,255,255,.78);max-width:460px;margin:26px 0 34px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+    .hero-bottom{position:absolute;z-index:2;bottom:34px;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;color:#e5e5df}
+    .hero-note{font-size:9px;letter-spacing:2px;text-transform:uppercase}
+    .scroll-line{display:flex;align-items:center;gap:13px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+    .scroll-line:before{content:"";height:1px;width:45px;background:var(--gold)}
+    .hero-stamp{position:absolute;right:9%;bottom:16%;z-index:2;width:118px;height:118px;border:1px solid #d0b47c99;border-radius:50%;display:grid;place-items:center;text-align:center;color:#f1dfbd;font:italic 15px var(--serif);transform:rotate(-12deg);background:#10271f55;backdrop-filter:blur(4px)}
+    .hero-stamp span{font:700 8px var(--sans);letter-spacing:2px;text-transform:uppercase;display:block;margin-top:4px}
+    /* Intro strip */
+    .info-strip{background:var(--green);color:white;padding:24px 0}
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .info-item{display:flex;justify-content:center;align-items:center;gap:13px;text-align:left}
+    .info-icon{width:38px;height:38px;border:1px solid #c9a66b77;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:16px}
+    .info-item strong{display:block;font:500 14px var(--serif)}
+    .info-item small{display:block;color:#b9c4bc;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+    /* Story */
+    .story{padding:130px 0;background:var(--paper)}
+    .story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:95px;align-items:center}
+    .story-visual{height:600px;position:relative;padding:0 45px 45px 0}
+    .story-main{height:100%;overflow:hidden}
+    .story-main img{transition:transform .8s}
+    .story-visual:hover .story-main img{transform:scale(1.04)}
+    .story-inset{position:absolute;right:0;bottom:0;width:46%;height:47%;border:9px solid var(--paper);overflow:hidden;box-shadow:var(--shadow)}
+    .story-tag{position:absolute;top:35px;left:-22px;writing-mode:vertical-rl;transform:rotate(180deg);background:var(--gold);color:var(--green);padding:16px 11px;font-size:9px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+    .story-text .eyebrow{margin-bottom:24px}
+    .story-text .section-title{margin-bottom:24px}
+    .story-text .section-copy{margin-bottom:30px}
+    .signature{display:flex;align-items:center;gap:15px;margin-top:36px}
+    .signature-mark{font:italic 27px var(--serif);color:var(--green3)}
+    .signature small{display:block;font-size:9px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+    /* Menu */
+    .menu-section{padding:120px 0 130px;background:var(--green);color:white;position:relative;overflow:hidden}
+    .menu-section:before{content:"FC";position:absolute;right:-15px;top:-95px;font:700 330px var(--serif);color:#ffffff08;pointer-events:none}
+    .menu-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px;position:relative}
+    .menu-head .section-title{max-width:570px}
+    .menu-head .section-copy{color:#bdc8bf}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+    .menu-card{position:relative;height:410px;overflow:hidden;background:#294337}
+    .menu-card img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+    .menu-card:hover img{transform:scale(1.08)}
+    .menu-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,15,10,.88),rgba(4,15,10,.03) 72%)}
+    .menu-card-content{position:absolute;z-index:2;left:26px;right:22px;bottom:25px}
+    .menu-card-content small{color:var(--gold);font-size:9px;letter-spacing:2px;text-transform:uppercase}
+    .menu-card-content h3{font:600 30px var(--serif);margin:7px 0}
+    .menu-card-content p{font-size:11px;line-height:1.7;color:#e0e5df;max-width:250px}
+    .menu-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:38px;padding-top:25px;border-top:1px solid #ffffff2a}
+    .menu-foot p{font-size:12px;color:#c2cdc5}
+    .menu-foot strong{color:var(--gold);font-weight:600}
+    /* Feature */
+    .feature{display:grid;grid-template-columns:1fr 1fr;min-height:610px;background:var(--cream)}
+    .feature-photo{min-height:610px;overflow:hidden}
+    .feature-photo img{transition:transform 1s}
+    .feature:hover .feature-photo img{transform:scale(1.035)}
+    .feature-content{display:flex;align-items:center;padding:80px clamp(35px,8vw,120px)}
+    .feature-content .eyebrow{margin-bottom:23px}
+    .feature-content .section-title{margin-bottom:24px}
+    .feature-list{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .feature-item{border-top:1px solid var(--line);padding-top:15px}
+    .feature-item b{font:600 18px var(--serif);display:block;margin-bottom:5px}
+    .feature-item span{font-size:10px;color:var(--muted);line-height:1.6}
+    /* Gallery */
+    .gallery{padding:125px 0;background:var(--paper)}
+    .gallery-head{text-align:center;margin-bottom:48px}
+    .gallery-head .eyebrow{justify-content:center;margin-bottom:20px}
+    .gallery-head .section-copy{margin:18px auto 0}
+    .gallery-grid{display:grid;grid-template-columns:1.15fr .85fr 1fr;grid-template-rows:245px 245px;gap:14px}
+    .gallery-item{overflow:hidden;position:relative;background:#ddd}
+    .gallery-item:first-child{grid-row:span 2}
+    .gallery-item:nth-child(4){grid-column:2/4}
+    .gallery-item img{transition:transform .8s}
+    .gallery-item:hover img{transform:scale(1.07)}
+    .gallery-item:after{content:"";position:absolute;inset:0;border:1px solid #ffffff22;pointer-events:none}
+    /* Reviews */
+    .reviews{padding:100px 0;background:#eae4d8}
+    .reviews-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+    .rating-big{font:600 82px/.95 var(--serif);color:var(--green);letter-spacing:-4px}
+    .stars{color:#c69d50;letter-spacing:5px;font-size:20px;margin:13px 0}
+    .rating-caption{font-size:11px;color:var(--muted)}
+    .review-quote{border-left:1px solid var(--gold);padding:10px 0 10px 35px}
+    .review-quote p{font:500 clamp(22px,3vw,34px)/1.45 var(--serif);color:var(--green)}
+    .review-quote small{display:block;margin-top:20px;color:var(--muted);font-size:9px;letter-spacing:1.6px;text-transform:uppercase}
+    /* Order CTA */
+    .order{padding:115px 0;background:var(--green);color:white;position:relative;overflow:hidden}
+    .order-bg{position:absolute;inset:0 0 0 48%;opacity:.25}
+    .order-bg img{mask-image:linear-gradient(90deg,transparent,black 35%)}
+    .order-inner{position:relative;z-index:2;max-width:650px}
+    .order-inner .eyebrow{margin-bottom:22px}
+    .order-inner .section-title{margin-bottom:20px}
+    .order-inner p{color:#c2cdc5;font-size:14px;line-height:1.8;max-width:470px;margin-bottom:30px}
+    .order-note{font-size:10px;color:#aebdb2;margin-top:18px;letter-spacing:.5px}
+    /* Contact/footer */
+    .contact{padding:95px 0;background:var(--paper)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+    .contact .section-title{margin:18px 0}
+    .contact-details{display:grid;gap:22px;margin-top:30px}
+    .contact-row{display:flex;gap:15px;align-items:center}
+    .contact-row .info-icon{flex-shrink:0}
+    .contact-row b{font:600 16px var(--serif);display:block}
+    .contact-row small{font-size:10px;color:var(--muted);display:block;margin-top:4px}
+    .contact-panel{background:var(--cream);padding:38px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px;position:relative;overflow:hidden}
+    .contact-panel:after{content:"FC";position:absolute;right:-5px;bottom:-60px;font:700 220px var(--serif);color:#10271f0a}
+    .contact-panel h3{font:600 35px var(--serif);position:relative;z-index:1}
+    .contact-panel p{font-size:12px;line-height:1.8;color:var(--muted);max-width:330px;position:relative;z-index:1}
+    .contact-panel .btn{align-self:flex-start;position:relative;z-index:1}
+    footer{background:#0b1c15;color:white;padding:38px 0}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .footer-copy{font-size:10px;color:#aab6ad}
+    .footer-links{display:flex;gap:22px}
+    .footer-links a{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#d2d8d3}
+    .footer-links a:hover{color:var(--gold)}
+    .floating-wa{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fae64;color:white;display:grid;place-items:center;box-shadow:0 8px 28px #0004;transition:.25s}
+    .floating-wa:hover{transform:translateY(-5px) scale(1.04)}
+    .floating-wa svg{width:27px;height:27px;fill:currentColor}
+    /* Motion */
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    /* Responsive */
+    @media(max-width:900px){
+      .nav-links{gap:19px}.nav-links a{font-size:9px}
+      .story-grid{gap:48px}.story-visual{height:500px}
+      .feature-content{padding:65px 45px}
+      .reviews-inner{gap:45px}
+    }
+    @media(max-width:700px){
+      .wrap{width:min(100% - 36px,560px)}
+      .nav-inner{height:74px}.brand-name{font-size:19px}
+      .menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:74px;left:0;width:100%;padding:24px;background:#10271f;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff22}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:15px 5px;border-bottom:1px solid #ffffff18;font-size:11px}
+      .nav-links .nav-cta{text-align:center;margin-top:12px;border:1px solid var(--gold)}
+      .hero{min-height:720px;height:90svh;max-height:850px}
+      .hero-bg img{object-position:58% center}
+      .hero-bg:after{background:linear-gradient(90deg,rgba(8,20,15,.84),rgba(8,20,15,.42)),linear-gradient(0deg,rgba(8,20,15,.45),transparent 60%)}
+      .hero-content{padding-top:55px}
+      .hero h1{font-size:clamp(55px,14vw,78px);letter-spacing:-2px}
+      .hero-copy{font-size:13px;max-width:360px;margin:22px 0 28px}
+      .hero-stamp{width:84px;height:84px;right:7%;bottom:17%;font-size:11px}
+      .hero-stamp span{font-size:6px}
+      .hero-bottom{bottom:22px}.hero-note{font-size:7px;letter-spacing:1px}.scroll-line{font-size:7px}
+      .info-grid{grid-template-columns:1fr;gap:17px}
+      .info-item{justify-content:flex-start;width:220px;margin:auto}
+      .story{padding:85px 0}
+      .story-grid{grid-template-columns:1fr;gap:45px}
+      .story-visual{height:440px;margin-left:10px}
+      .story-tag{left:-10px}
+      .section-title{letter-spacing:-1px}
+      .menu-section{padding:85px 0}
+      .menu-head{display:block;margin-bottom:35px}
+      .menu-head .section-copy{margin-top:18px}
+      .menu-grid{grid-template-columns:1fr 1fr;gap:12px}
+      .menu-card{height:310px}
+      .menu-card-content{left:15px;bottom:17px}
+      .menu-card-content h3{font-size:23px}
+      .menu-card-content p{font-size:10px}
+      .menu-foot{align-items:flex-start;flex-direction:column}
+      .feature{grid-template-columns:1fr}
+      .feature-photo{min-height:370px;height:370px}
+      .feature-content{padding:70px 24px}
+      .gallery{padding:85px 0}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px 170px;gap:9px}
+      .gallery-item:first-child{grid-row:span 2}
+      .gallery-item:nth-child(4){grid-column:auto}
+      .gallery-item:last-child{grid-column:2}
+      .reviews{padding:75px 0}
+      .reviews-inner{grid-template-columns:1fr;gap:35px}
+      .rating-big{font-size:70px}
+      .review-quote{padding-left:22px}
+      .order{padding:85px 0}
+      .order-bg{inset:0;opacity:.16}
+      .order-bg img{mask-image:linear-gradient(90deg,black,black)}
+      .contact{padding:75px 0}
+      .contact-grid{grid-template-columns:1fr;gap:35px}
+      .contact-panel{min-height:270px;padding:28px}
+      .footer-inner{flex-direction:column;text-align:center}
+      .footer-links{flex-wrap:wrap;justify-content:center}
+    }
+    @media(max-width:390px){
+      .hero-actions .btn{width:100%}
+      .menu-grid{grid-template-columns:1fr}
+      .menu-card{height:340px}
+      .feature-list{grid-template-columns:1fr 1fr}
+    }
+  </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="cup" viewBox="0 0 120 120"><path d="M26 58h58v16a26 26 0 0 1-26 26h-6a26 26 0 0 1-26-26z"/><path d="M84 64h8a9 9 0 0 1 0 18H82"/><path d="M16 108h88"/><path class="steam" d="M46 46c-7-9 7-13 0-24M64 46c-7-9 7-13 0-24"/></symbol>
-<symbol id="glass" viewBox="0 0 120 120"><path d="M34 32h52l-6 72H40z"/><path d="M37 56h46"/><path d="M72 12 62 50"/><rect x="48" y="64" width="14" height="14" rx="3"/><rect x="62" y="80" width="12" height="12" rx="3"/></symbol>
-<symbol id="juice" viewBox="0 0 120 120"><path d="M34 36h46l-4 66H38z"/><circle cx="88" cy="42" r="15"/><path d="M88 27v30M73 42h30"/><path d="M40 62h36"/></symbol>
-<symbol id="plate" viewBox="0 0 120 120"><circle cx="60" cy="62" r="42"/><circle cx="60" cy="62" r="28"/><path d="M48 52c4 14 20 14 24 0M52 72h16"/></symbol>
-<symbol id="cake" viewBox="0 0 120 120"><path d="M16 88 104 80V60L16 50z"/><path d="M16 50l88 10M16 70l88-8"/><path d="M10 100h100"/><circle cx="82" cy="44" r="6"/></symbol>
-<symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.9 9.9 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
-</svg>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Fairway Coffee home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fairway Coffee<small>Good coffee. Great moments.</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a class="nav-cta" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20Please%20share%20your%20latest%20menu." target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+      </nav>
+    </div>
+  </header>
 
-<nav id="nav"><div class="w nb">
- <a class="lg" href="#top" aria-label="Fairway Coffee home"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="9" ry="13" transform="rotate(30 16 16)"/><path d="M10 9c6 4 6 10 12 14" /></svg>FAIRWAY</a>
- <div class="nl" id="nl"><a href="#story">Story</a><a href="#menu">Menu</a><a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
- <div class="nr"><a class="btn gold" data-order href="#" target="_blank" rel="noopener">ORDER NOW</a><button class="bg" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="nl"><i></i><i></i><i></i></button></div>
-</div></nav>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2200&q=90" alt="Freshly brewed coffee in a warm cafe setting">
+      </div>
+      <div class="wrap">
+        <div class="hero-content reveal">
+          <span class="eyebrow">A little moment of indulgence</span>
+          <h1>Good coffee.<br><em>Great moments.</em></h1>
+          <p class="hero-copy">From your first sip to your favourite bite, make room for something delicious. Discover the Fairway Coffee experience.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">Explore the menu <span class="arrow">↗</span></a>
+            <a class="btn btn-outline" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20Please%20share%20your%20latest%20menu." target="_blank" rel="noopener">Order on WhatsApp <span class="arrow">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stamp">Made for<br>good moments<span>Fairway Coffee</span></div>
+      <div class="wrap hero-bottom">
+        <span class="hero-note">Coffee · Food · Good company</span>
+        <span class="scroll-line">Scroll to discover</span>
+      </div>
+    </section>
 
-<header class="hero" id="top">
- <div class="ph" id="heroBg" data-src="images/hero.jpg"><div class="im"></div><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#cup"/></svg></div>
- <div class="w">
-  <h1><span>GOOD COFFEE.</span> <span><em>GREAT MOMENTS.</em></span></h1>
-  <p>Discover exceptional coffee, delicious food, and unforgettable flavours with Fairway Coffee.</p>
-  <div class="cta"><a class="btn gold" href="#menu">EXPLORE OUR MENU</a><a class="btn ghost" data-order href="#" target="_blank" rel="noopener">ORDER ON WHATSAPP</a></div>
- </div>
- <div class="scroll" aria-hidden="true"></div>
-</header>
+    <section class="info-strip" aria-label="Business highlights">
+      <div class="wrap info-grid">
+        <div class="info-item"><span class="info-icon">◷</span><span><strong>Open 24 Hours</strong><small>Always here for your cravings</small></span></div>
+        <div class="info-item"><span class="info-icon">✦</span><span><strong>Rs. 1,000–2,000</strong><small>Reported average per person</small></span></div>
+        <div class="info-item"><span class="info-icon">↗</span><span><strong>Delivery Only</strong><small>Order directly on WhatsApp</small></span></div>
+      </div>
+    </section>
 
-<main>
-<section class="about" id="story"><div class="w split">
- <div class="ph rv" data-src="images/about.jpg"><div class="im"></div><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#cup"/></svg></div>
- <div class="rv"><span class="eyebrow">OUR STORY</span><h2>MORE THAN JUST COFFEE.</h2>
- <p>At Fairway Coffee, every cup and every meal is an opportunity to enjoy something special. Discover a welcoming experience built around great coffee, delicious food, and quality.</p></div>
-</div></section>
+    <section class="story" id="story">
+      <div class="wrap story-grid">
+        <div class="story-visual reveal">
+          <div class="story-main"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1100&q=88" alt="Barista preparing a coffee"></div>
+          <div class="story-inset"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=88" alt="Fresh cappuccino served in a ceramic cup"></div>
+          <span class="story-tag">The Fairway experience</span>
+        </div>
+        <div class="story-text reveal">
+          <span class="eyebrow">A taste worth returning to</span>
+          <h2 class="section-title">More than just<br>your coffee break.</h2>
+          <p class="section-copy">Good food has a way of bringing a moment together. Fairway Coffee is here for the coffee cravings, the delicious bites and the little breaks that make your day better.</p>
+          <p class="section-copy">Explore the menu, find something you love and place your order with a simple WhatsApp message.</p>
+          <div class="signature"><span class="signature-mark">Fairway</span><span><small>Good coffee. Great moments.</small></span></div>
+        </div>
+      </div>
+    </section>
 
-<section id="menu"><div class="w">
- <div class="mh rv"><div><span class="eyebrow">SIGNATURE MENU</span><h2>Taste what we pour<br>and plate.</h2></div>
- <div class="spend"><small>AVERAGE SPENDING</small><b>Rs. 1,000 – 2,000 per person</b></div></div>
- <div class="tabs rv" id="tabs" role="group" aria-label="Menu categories"></div>
- <p class="note">Sample items are shown below. Message us on WhatsApp for the full, current menu and prices.</p>
- <div class="mg" id="mg" aria-live="polite"></div>
-</div></section>
+    <section class="menu-section" id="menu">
+      <div class="wrap">
+        <div class="menu-head reveal">
+          <div><span class="eyebrow">Something for every craving</span><h2 class="section-title">A menu made<br>for good moments.</h2></div>
+          <p class="section-copy">Coffee, refreshing drinks and delicious food — discover the kind of flavour you're in the mood for. Message us for the latest menu and prices.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="Cappuccino with latte art">
+            <div class="menu-card-content"><small>01 / Coffee</small><h3>Hot Coffee</h3><p>Rich aromas and comforting coffee moments.</p></div>
+          </article>
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced coffee served in a glass">
+            <div class="menu-card-content"><small>02 / Refresh</small><h3>Cold Coffee</h3><p>Cool, smooth and made for a refreshing break.</p></div>
+          </article>
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="Coffee being poured">
+            <div class="menu-card-content"><small>03 / Signature</small><h3>Signature Drinks</h3><p>Make your next sip a little more special.</p></div>
+          </article>
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=85" alt="Fresh fruit beverage">
+            <div class="menu-card-content"><small>04 / Fresh</small><h3>Fresh Juices</h3><p>A bright and refreshing choice for your day.</p></div>
+          </article>
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Freshly prepared restaurant food">
+            <div class="menu-card-content"><small>05 / Savour</small><h3>Delicious Food</h3><p>Satisfying bites for when hunger calls.</p></div>
+          </article>
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1551024506-0ffe828d5c32?auto=format&fit=crop&w=900&q=85" alt="Freshly made dessert">
+            <div class="menu-card-content"><small>06 / Sweet</small><h3>Desserts</h3><p>Finish your moment with something sweet.</p></div>
+          </article>
+        </div>
+        <div class="menu-foot reveal">
+          <p><strong>Average reported spending:</strong> Rs. 1,000–2,000 per person. Menu items and prices are available directly from the business.</p>
+          <a class="btn btn-gold" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20Please%20send%20me%20your%20latest%20menu%20and%20prices." target="_blank" rel="noopener">Request full menu ↗</a>
+        </div>
+      </div>
+    </section>
 
-<section class="why" id="why"><div class="w">
- <div class="rv"><span class="eyebrow">WHY FAIRWAY</span><h2>Made to be enjoyed.</h2></div>
- <div class="fg">
-  <div class="f rv"><svg viewBox="0 0 48 48"><path d="M24 5l5.2 10.6 11.8 1.7-8.5 8.3 2 11.7L24 31.7 13.5 37.3l2-11.7L7 17.3l11.8-1.7z"/></svg><h3>Quality &amp; Taste</h3><p>Great coffee and food, made with care and quality in every order.</p></div>
-  <div class="f rv"><svg viewBox="0 0 48 48"><path d="M24 6c8 8 12 14 12 21a12 12 0 0 1-24 0c0-7 4-13 12-21z"/><path d="M18 28a6 6 0 0 0 6 6"/></svg><h3>Freshly Prepared</h3><p>Every order is prepared fresh before it leaves our kitchen.</p></div>
-  <div class="f rv"><svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="16"/><circle cx="24" cy="26" r="10"/><path d="M8 8v10M12 8v10M8 13h4M40 8c-3 3-3 9 0 11v-11"/></svg><h3>Delicious Food</h3><p>Dishes and desserts that sit beautifully beside your coffee.</p></div>
-  <div class="f rv"><svg viewBox="0 0 48 48"><path d="M8 12h32v20H20l-8 7v-7H8z"/><path d="M16 19h16M16 25h10"/></svg><h3>Convenient Ordering</h3><p>Message us on WhatsApp and we take it from there. Delivery only.</p></div>
- </div>
-</div></section>
+    <section class="feature">
+      <div class="feature-photo"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1300&q=90" alt="Coffee beans and freshly prepared coffee"></div>
+      <div class="feature-content">
+        <div class="reveal">
+          <span class="eyebrow">The little things matter</span>
+          <h2 class="section-title">Your cravings.<br>Our kind of comfort.</h2>
+          <p class="section-copy">Whether it's time for a coffee or a satisfying meal, make Fairway Coffee part of your next delicious moment.</p>
+          <div class="feature-list">
+            <div class="feature-item"><b>Good taste</b><span>Find a flavour for your mood.</span></div>
+            <div class="feature-item"><b>Easy ordering</b><span>Connect with us directly.</span></div>
+            <div class="feature-item"><b>Anytime</b><span>Open 24 hours, as listed.</span></div>
+            <div class="feature-item"><b>At your door</b><span>Delivery-only service.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="gallery"><div class="w">
- <div class="rv"><span class="eyebrow">THE GALLERY</span><h2>A feast for the eyes.</h2></div>
- <div class="gal" id="gal"></div>
-</div></section>
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="gallery-head reveal">
+          <span class="eyebrow">A feast for the eyes</span>
+          <h2 class="section-title">A closer look at<br>the good stuff.</h2>
+          <p class="section-copy">Coffee moments, delicious details and inspiration for your next order.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1000&q=88" alt="Coffee and cafe atmosphere"></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=88" alt="Barista pouring coffee"></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=88" alt="Iced coffee drink"></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=88" alt="Coffee beans and brewing equipment"></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1551024506-0ffe828d5c32?auto=format&fit=crop&w=800&q=88" alt="Dessert pastry"></div>
+        </div>
+      </div>
+    </section>
 
-<section id="reviews" style="background:#0C100E"><div class="w rt">
- <div class="rv"><span class="eyebrow">GOOGLE REVIEWS</span><div class="score">4.1<small> / 5</small></div>
-  <div class="stars" role="img" aria-label="Rated 4.1 out of 5">★★★★★</div><p>66 Google reviews</p></div>
- <div class="rc">
-  <div class="r rv"><q>Add a real customer review here.</q><span>CUSTOMER NAME · GOOGLE REVIEW</span></div>
-  <div class="r rv"><q>Add a real customer review here.</q><span>CUSTOMER NAME · GOOGLE REVIEW</span></div>
-  <div class="r rv"><q>Add a real customer review here.</q><span>CUSTOMER NAME · GOOGLE REVIEW</span></div>
- </div>
-</div></section>
+    <section class="reviews" id="reviews">
+      <div class="wrap reviews-inner">
+        <div class="reveal">
+          <span class="eyebrow">Loved by customers</span>
+          <div class="rating-big">4.1<span style="font-size:30px;letter-spacing:0"> / 5</span></div>
+          <div class="stars" aria-label="4.1 out of 5 stars">★★★★☆</div>
+          <p class="rating-caption">Google rating · 66 reviews (as shown in supplied listing)</p>
+        </div>
+        <div class="review-quote reveal">
+          <p>“Every good moment deserves a great cup — and something delicious to go with it.”</p>
+          <small>Fairway Coffee · Brand message, not a customer review</small>
+        </div>
+      </div>
+    </section>
 
-<section class="order" id="order"><div class="w rv">
- <span class="eyebrow">DELIVERY ONLY</span>
- <h2>YOUR FAVOURITE FLAVOURS, JUST A MESSAGE AWAY.</h2>
- <p>Craving something delicious? Connect with Fairway Coffee directly on WhatsApp and place your order.</p>
- <a class="btn wa big" data-order href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>ORDER ON WHATSAPP</a>
- <p style="margin:18px 0 0;font-size:15px">+92 305 8593000</p>
-</div></section>
+    <section class="order" id="order">
+      <div class="order-bg"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=85" alt=""></div>
+      <div class="wrap">
+        <div class="order-inner reveal">
+          <span class="eyebrow">Your next craving starts here</span>
+          <h2 class="section-title">Good things are<br>just a message away.</h2>
+          <p>Want to see what's on the menu? Message Fairway Coffee on WhatsApp for the latest menu, prices and ordering details.</p>
+          <a class="btn btn-gold" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20Please%20share%20your%20latest%20menu%20and%20help%20me%20place%20an%20order." target="_blank" rel="noopener">Start your order on WhatsApp ↗</a>
+          <div class="order-note">Delivery-only service · Open 24 hours (business listing)</div>
+        </div>
+      </div>
+    </section>
 
-<section id="contact"><div class="w">
- <div class="rv"><span class="eyebrow">FIND US</span><h2>Contact &amp; hours.</h2></div>
- <div class="cg">
-  <div class="ci rv"><div><small>BUSINESS</small><b>Fairway Coffee</b></div><div><small>HOURS</small><b>Open 24 Hours</b></div><div><small>SERVICE</small><b>Delivery Only</b></div><div><small>WHATSAPP ORDERING</small><b><a href="https://wa.me/923058593000" target="_blank" rel="noopener">+92 305 8593000</a></b></div></div>
-  <div class="map rv" id="map">Map location to be added. Set MAP_SRC in the script to the Google Maps embed link once the exact address is confirmed.</div>
- </div>
-</div></section>
-</main>
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Let's get you something good</span>
+          <h2 class="section-title">Say hello to<br>Fairway Coffee.</h2>
+          <p class="section-copy">For menu details and delivery orders, connect with the team directly on WhatsApp.</p>
+          <div class="contact-details">
+            <div class="contact-row"><span class="info-icon">◷</span><span><b>Open 24 Hours</b><small>According to the supplied business listing</small></span></div>
+            <div class="contact-row"><span class="info-icon">⌂</span><span><b>Delivery Only</b><small>Cloud kitchen · Delivery service</small></span></div>
+            <div class="contact-row"><span class="info-icon">✆</span><span><b>+92 305 8593000</b><small>WhatsApp ordering contact — confirm before publishing</small></span></div>
+          </div>
+        </div>
+        <div class="contact-panel reveal">
+          <div><span class="eyebrow">Fairway Coffee</span><h3>Make today<br>a little better.</h3></div>
+          <p>Ask for the latest menu, check availability and place your order directly with the business.</p>
+          <a class="btn btn-dark" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer><div class="w">
- <div class="fc">
-  <div><a class="lg" href="#top" style="padding:0">FAIRWAY</a><p style="margin-top:14px;max-width:260px">Good coffee. Great moments. Delivered.</p></div>
-  <div><h4>EXPLORE</h4><a href="#story">Our Story</a><a href="#why">Why Fairway</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a></div>
-  <div><h4>MENU</h4><a href="#menu" data-cat="0">Hot Coffee</a><a href="#menu" data-cat="1">Cold Coffee</a><a href="#menu" data-cat="4">Delicious Food</a><a href="#menu" data-cat="5">Desserts</a></div>
-  <div><h4>CONNECT</h4><a href="https://wa.me/923058593000" target="_blank" rel="noopener">WhatsApp +92 305 8593000</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></div>
- </div>
- <div class="cp"><span>© <span id="yr">2026</span> Fairway Coffee. All rights reserved.</span><span>Open 24 Hours · Delivery Only</span></div>
-</div></footer>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">F</span><span class="brand-name">Fairway Coffee<small>Good coffee. Great moments.</small></span></a>
+      <span class="footer-copy">© <span id="year"></span> Fairway Coffee. All rights reserved.</span>
+      <div class="footer-links"><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+    </div>
+  </footer>
 
-<a class="fab" data-order href="#" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+  <a class="floating-wa" href="https://wa.me/923058593000?text=Hello%20Fairway%20Coffee!%20Please%20share%20your%20latest%20menu." target="_blank" rel="noopener" aria-label="Chat with Fairway Coffee on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.21c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29s.98 2.65 1.12 2.83c.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.58.66.21 1.26.18 1.73.11.53-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32M16.03 3C8.85 3 3.01 8.84 3.01 16.02c0 2.29.6 4.52 1.74 6.49L3 29l6.66-1.75a13 13 0 0 0 6.37 1.62h.01c7.18 0 13.02-5.84 13.02-13.02 0-3.48-1.35-6.75-3.81-9.21A12.94 12.94 0 0 0 16.03 3m0 23.68h-.01c-1.99 0-3.94-.54-5.63-1.56l-.4-.24-3.95 1.04 1.05-3.85-.26-.4a10.63 10.63 0 0 1-1.63-5.65C5.2 10.15 10.15 5.2 16.03 5.2c2.84 0 5.51 1.11 7.52 3.12a10.56 10.56 0 0 1 3.11 7.53c0 5.88-4.78 10.83-10.63 10.83"/></svg>
+  </a>
 
-<script>
-/* ===== EDIT HERE ===== */
-const WA="923058593000";
-const MSG="Hello Fairway Coffee! I would like to place an order. Please share your menu.";
-const MAP_SRC=""; /* paste the Google Maps embed URL (src of the iframe) once the address is confirmed */
-const FB="https://www.facebook.com/"; /* replace with the Facebook page link */
-/* Photos: drop files in an /images folder next to this file. A missing photo falls back to artwork, never a broken image. */
-const GALLERY=[["images/gallery-1.jpg","COFFEE PREPARATION","cup"],["images/gallery-2.jpg","COFFEE PRESENTATION","cup"],["images/gallery-3.jpg","DELICIOUS MEALS","plate"],["images/gallery-4.jpg","SIGNATURE DRINKS","glass"],["images/gallery-5.jpg","RESTAURANT FOOD","plate"],["images/gallery-6.jpg","DESSERTS","cake"]];
-const MENU=[
- {c:"Hot Coffee",a:"cup",items:[["Sample Hot Coffee 1","Add a short description of this item.","Rs. ---","images/hot-1.jpg"],["Sample Hot Coffee 2","Add a short description of this item.","Rs. ---","images/hot-2.jpg"]]},
- {c:"Cold Coffee",a:"glass",items:[["Sample Cold Coffee 1","Add a short description of this item.","Rs. ---","images/cold-1.jpg"],["Sample Cold Coffee 2","Add a short description of this item.","Rs. ---","images/cold-2.jpg"]]},
- {c:"Signature Drinks",a:"glass",items:[["Sample Signature Drink 1","Add a short description of this item.","Rs. ---","images/sig-1.jpg"],["Sample Signature Drink 2","Add a short description of this item.","Rs. ---","images/sig-2.jpg"]]},
- {c:"Fresh Juices",a:"juice",items:[["Sample Fresh Juice 1","Add a short description of this item.","Rs. ---","images/juice-1.jpg"],["Sample Fresh Juice 2","Add a short description of this item.","Rs. ---","images/juice-2.jpg"]]},
- {c:"Delicious Food",a:"plate",items:[["Sample Dish 1","Add a short description of this item.","Rs. ---","images/food-1.jpg"],["Sample Dish 2","Add a short description of this item.","Rs. ---","images/food-2.jpg"]]},
- {c:"Desserts",a:"cake",items:[["Sample Dessert 1","Add a short description of this item.","Rs. ---","images/dessert-1.jpg"],["Sample Dessert 2","Add a short description of this item.","Rs. ---","images/dessert-2.jpg"]]}
-];
-/* ===================== */
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-const waUrl="https://wa.me/"+WA+"?text="+encodeURIComponent(MSG);
-function slot(el){const s=el.dataset.src;if(!s)return;const i=new Image();i.onload=()=>{el.querySelector(".im").style.backgroundImage='url("'+s+'")';el.classList.add("has")};i.src=s}
-const art=a=>`<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#${a}"/></svg>`;
-/* gallery */
-$("#gal").innerHTML=GALLERY.map(g=>`<figure class="gi ph rv" data-src="${g[0]}"><div class="im"></div>${art(g[2])}<figcaption>${g[1]}</figcaption></figure>`).join("");
-/* menu */
-let cat=0;
-$("#tabs").innerHTML=MENU.map((m,i)=>`<button class="tab" data-i="${i}" aria-pressed="${i==0}">${m.c}</button>`).join("");
-function menu(){
- $$(".tab").forEach(t=>t.setAttribute("aria-pressed",+t.dataset.i===cat));
- const m=MENU[cat];
- $("#mg").innerHTML=m.items.map((x,i)=>`<article class="mc" style="animation-delay:${i*90}ms"><div class="ph" data-src="${x[3]}"><div class="im"></div>${art(m.a)}</div><div class="mb"><h3>${x[0]}</h3><p>${x[1]}</p><div class="mp"><b>${x[2]}</b><a class="btn gold" data-order href="#" target="_blank" rel="noopener">ORDER NOW</a></div></div></article>`).join("");
- wire();
-}
-function wire(){$$("[data-order]").forEach(a=>a.href=waUrl);$$(".ph[data-src]:not(.done)").forEach(e=>{e.classList.add("done");slot(e)})}
-$("#tabs").onclick=e=>{const t=e.target.closest(".tab");if(t){cat=+t.dataset.i;menu()}};
-$$("[data-cat]").forEach(a=>a.onclick=()=>{cat=+a.dataset.cat;menu()});
-menu();
-$$("footer a[href*=facebook]").forEach(a=>a.href=FB);
-/* map */
-if(MAP_SRC)$("#map").innerHTML=`<iframe src="${MAP_SRC}" title="Fairway Coffee location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
-$("#yr").textContent=new Date().getFullYear();
-/* nav */
-const nav=$("#nav"),bg=$("#bg");
-bg.onclick=()=>{const o=nav.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
-$$("#nl a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");bg.setAttribute("aria-expanded","false")}));
-const secs=["story","menu","why","gallery","reviews","contact"].map(id=>document.getElementById(id));
-let tick=false;
-function onScroll(){nav.classList.toggle("s",scrollY>40);
- const y=scrollY;if(!calm&&y<innerHeight)$("#heroBg").style.translate=`0 ${y*.18}px`;
- let cur="";secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
- $$("#nl a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+cur));tick=false}
-addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
-/* reveal */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
-$$(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+"ms";io.observe(el)});
-</script>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '×' : '☰';
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '☰';
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
